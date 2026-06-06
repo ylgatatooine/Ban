@@ -103,7 +103,7 @@ This ladder is meant to build real capability, not just produce demos. Each step
 
 ## Library
 
-The detailed background, strategy, and roadmap for this practice scheme live in [library/agentic-coding-scheme.md](library/agentic-coding-scheme.md).
+The detailed background, strategy, and roadmap for this practice scheme live in the [library](library/README.md), starting with [library/ai_building_incremental_learning_roadmap.md](library/ai_building_incremental_learning_roadmap.md).
 
 ## Long-Term Theme
 
